@@ -1,0 +1,12 @@
+name: flutter_language_detect_example
+description: An example console application using the flutter_language_detect package.
+version: 1.0.0
+publish_to: none
+
+environment:
+  sdk: ^3.7.2
+  flutter: "^3.29.3"
+
+dependencies:
+  flutter_language_detect:
+    path: ../
