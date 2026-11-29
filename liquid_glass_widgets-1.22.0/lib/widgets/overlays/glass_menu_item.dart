@@ -273,6 +273,7 @@ class GlassMenuLabel extends StatelessWidget {
                   fontSize: 11,
                   fontWeight: FontWeight.w600,
                   letterSpacing: 0.8,
+                  decoration: TextDecoration.none,
                 ),
           ),
     );
@@ -420,6 +421,7 @@ class _GlassMenuItemState extends State<GlassMenuItem>
                                       color: textColor,
                                       fontSize: 17,
                                       fontWeight: FontWeight.w400,
+                                      decoration: TextDecoration.none,
                                     ),
                               ),
                               if (widget.subtitle != null)
@@ -432,6 +434,7 @@ class _GlassMenuItemState extends State<GlassMenuItem>
                                         color: textColor.withValues(alpha: 0.6),
                                         fontSize: 13,
                                         fontWeight: FontWeight.w400,
+                                        decoration: TextDecoration.none,
                                       ),
                                 ),
                             ],

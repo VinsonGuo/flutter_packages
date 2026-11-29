@@ -2208,9 +2208,15 @@ class _GlassMenuState extends State<GlassMenu> with TickerProviderStateMixin {
     // is off, so the menu stays next to its trigger in traversal order.
     return OverlaySemanticsHost(
       enabled: widget.showDismissBarrier,
-      child: Semantics(
-        textDirection: Directionality.maybeOf(context) ?? TextDirection.ltr,
-        child: overlay,
+      child: DefaultTextStyle(
+        style: CupertinoTheme.of(context)
+            .textTheme
+            .textStyle
+            .copyWith(decoration: TextDecoration.none),
+        child: Semantics(
+          textDirection: Directionality.maybeOf(context) ?? TextDirection.ltr,
+          child: overlay,
+        ),
       ),
     );
   }
