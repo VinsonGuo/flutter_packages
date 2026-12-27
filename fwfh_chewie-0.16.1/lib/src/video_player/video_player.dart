@@ -194,7 +194,7 @@ class _VideoPlayerState extends State<VideoPlayer> {
         return;
       }
       ScaffoldMessenger.of(context).clearSnackBars();
-      final message = e.type == GalExceptionType.accessDenied
+      final message = e.type == GalExceptionType.permissionDenied
           ? 'Please grant necessary permissions.'
           : 'Video save failed: ${e.type.message}';
       ScaffoldMessenger.of(context).showSnackBar(SnackBar(

@@ -10,7 +10,7 @@ dependencies:
   flutter:
     sdk: flutter
   flutter_widget_from_html_core: ">=0.14.2 <0.19.0"
-  gal: ^2.3.3
+  gal: ^3.0.2
   material_ui: ^1.1.0
   video_player: ^2.2.9
 dev_dependencies:
